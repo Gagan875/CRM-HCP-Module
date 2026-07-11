@@ -1,0 +1,14 @@
+fastapi==0.111.0
+uvicorn==0.30.1
+python-dotenv==1.0.1
+langchain==0.2.16
+langchain-groq==0.1.9
+langgraph==0.1.19
+langchain-core==0.2.38
+sqlalchemy==2.0.31
+asyncpg==0.29.0
+psycopg2-binary==2.9.9
+alembic==1.13.1
+pydantic==2.7.4
+python-multipart==0.0.9
+httpx==0.27.0

@@ -1,0 +1,98 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f4f6f9;
+}
+
+/* Nav */
+.nav {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 0 24px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: var(--shadow);
+  flex-shrink: 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navBrand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.navLogo {
+  color: var(--primary);
+  font-size: 16px;
+}
+
+.navModule {
+  font-size: 11px;
+  font-weight: 500;
+  background: var(--primary-light);
+  color: var(--primary);
+  padding: 2px 8px;
+  border-radius: 10px;
+  margin-left: 4px;
+}
+
+.navLinks {
+  display: flex;
+  gap: 0;
+}
+
+.navLinks button {
+  font-family: 'Inter', sans-serif;
+  text-decoration: none;
+  font-size: 13px;
+  color: var(--text-secondary);
+  padding: 4px 14px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.15s;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.navLinks button:hover { color: var(--text); background: var(--surface-2); }
+.navLinks button.active { color: var(--primary); background: var(--primary-light); }
+
+/* Layout */
+.main {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 16px;
+  padding: 16px 24px 24px;
+  flex: 1;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+  align-items: start;
+}
+
+.formCol { min-width: 0; }
+
+.sideCol {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: sticky;
+  top: 68px;
+}
+
+.chatWrap { height: 520px; }
+
+.fullCol {
+  grid-column: 1 / -1;
+  min-width: 0;
+}
